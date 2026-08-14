@@ -1,0 +1,106 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>CineVerse</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav">
+        <a class="logo" href="index.html">Cine<span>Verse</span></a
+        ><button class="menu">☰</button>
+        <nav class="navlinks">
+          <a class="active" href="index.html">Home</a
+          ><a href="movies.html">Movies</a><a href="movies.html">TV Shows</a
+          ><a href="genres.html">Genres</a
+          ><a href="watchlist.html">Watchlist</a>
+        </nav>
+        <div class="search">
+          ⌕<input id="searchInput" placeholder="Search movies..." />
+        </div>
+        <button id="theme" class="iconbtn">☾</button
+        ><a class="btn primary" data-account href="login.html">Login</a>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div
+          class="hero-bg"
+          style="
+            background-image: url(&quot;https://picsum.photos/seed/cinema/1600/900&quot;);
+          "
+        ></div>
+        <div class="container hero-content">
+          <div class="eyebrow">Featured Premiere · 4K</div>
+          <h1>Neon Horizon</h1>
+          <div class="meta">★ 8.9 · 2026 · Action · 2h 15m · Hindi</div>
+          <p class="desc">
+            Enter a futuristic city where a rogue coder must uncover a hidden
+            signal before an unknown force controls the entire network.
+          </p>
+          <div class="actions">
+            <a class="btn primary" href="watch.html?id=1">▶ Watch Now</a
+            ><a class="btn secondary" href="movie-details.html?id=1"
+              >More Info</a
+            >
+          </div>
+        </div>
+      </section>
+      <div class="container">
+        <section class="section">
+          <div class="section-head">
+            <h2>Trending Movies</h2>
+            <a href="movies.html">View all →</a>
+          </div>
+          <div class="row" id="trending"></div>
+        </section>
+        <section class="section">
+          <div class="section-head"><h2>Popular Movies</h2></div>
+          <div class="row" id="popular"></div>
+        </section>
+        <section class="section">
+          <div class="section-head"><h2>Latest Releases</h2></div>
+          <div class="row" id="latest"></div>
+        </section>
+        <section class="section">
+          <div class="section-head"><h2>Top Rated</h2></div>
+          <div class="row" id="rated"></div>
+        </section>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="logo">Cine<span>Verse</span></div>
+          <p>
+            Premium demo streaming experience built with HTML, CSS and
+            JavaScript.
+          </p>
+        </div>
+        <div>
+          <b>Explore</b>
+          <p><a href="movies.html">Movies</a></p>
+          <p><a href="genres.html">Genres</a></p>
+        </div>
+        <div>
+          <b>Account</b>
+          <p><a href="login.html">Login</a></p>
+          <p><a href="watchlist.html">Watchlist</a></p>
+        </div>
+        <div>
+          <b>Legal</b>
+          <p>Privacy</p>
+          <p>Terms</p>
+          <p>DMCA</p>
+        </div>
+      </div>
+    </footer>
+    <div id="toast" class="toast"></div>
+    <button class="iconbtn backtop">↑</button>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/auth.js"></script>
+  </body>
+</html>

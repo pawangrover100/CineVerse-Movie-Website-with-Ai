@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>My Profile | CineVerse</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav">
+        <a class="logo" href="index.html">Cine<span>Verse</span></a
+        ><button class="menu">☰</button>
+        <nav class="navlinks">
+          <a href="index.html">Home</a><a href="movies.html">Movies</a
+          ><a href="genres.html">Genres</a><a href="watchlist.html">Watchlist</a
+          ><a class="active" href="profile.html">Profile</a>
+        </nav>
+        <a class="btn secondary account-link" data-account href="profile.html"
+          >Profile</a
+        >
+      </div>
+    </header>
+    <main class="container page">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">ACCOUNT</p>
+          <h1>My Profile</h1>
+        </div>
+      </div>
+      <section class="profile-hero">
+        <div id="avatar" class="avatar">DU</div>
+        <div>
+          <h2 id="profileName">Demo User</h2>
+          <p id="profileEmail" class="small">demo@example.com</p>
+          <p class="small">Member since <span id="memberSince">Today</span></p>
+        </div>
+      </section>
+      <section class="profile-stats">
+        <div class="stat-card">
+          <span class="small">Watchlist</span><strong id="watchCount">0</strong>
+        </div>
+        <div class="stat-card">
+          <span class="small">Movies Watched</span
+          ><strong id="watchedCount">0</strong>
+        </div>
+        <div class="stat-card">
+          <span class="small">Reviews</span><strong id="reviewCount">0</strong>
+        </div>
+      </section>
+      <section class="form">
+        <h2>Account & Library</h2>
+        <p class="small">Manage your saved movies and viewing activity.</p>
+        <div class="profile-actions">
+          <a class="btn primary" href="watchlist.html">♡ My Watchlist</a
+          ><a class="btn secondary" href="movies.html">Browse Movies</a
+          ><button id="logout" class="btn secondary">Logout</button>
+        </div>
+      </section>
+    </main>
+    <div id="toast" class="toast"></div>
+    <script src="js/app.js"></script>
+    <script src="js/profile.js"></script>
+  </body>
+</html>
